@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📚 My Book Library</h1>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="search" placeholder="Search books...">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+    </select>
+  </section>
+
+  <section class="add-book">
+    <h2>Add New Book</h2>
+    <input type="text" id="title" placeholder="Book Title">
+    <input type="text" id="author" placeholder="Author">
+    <input type="text" id="category" placeholder="Category">
+    <button onclick="addBook()">Add Book</button>
+  </section>
+
+  <section class="library">
+    <h2>Library</h2>
+    <div id="bookList"></div>
+  </section>
+
+  <section class="history">
+    <h2>Borrowing History</h2>
+    <ul id="historyList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
